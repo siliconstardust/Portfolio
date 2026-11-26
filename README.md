@@ -9,3 +9,4 @@ Deploy on Vercel: push to GitHub, import the repo, framework Vite, deploy.
 - Skill proficiency labels in `SKILLS` are estimates; edit them to be accurate.
 ## Notes
 Resume lives at `public/resume.pdf`. Project screenshots are in `public/projects/`. Repos and live demos are set in `PROJECTS` (`src/data/content.js`). IntelliTour and EmployeeAttrition have no live demo yet.
+PMBQ3H
